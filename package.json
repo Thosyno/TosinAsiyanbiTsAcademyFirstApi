@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "npm --prefix TosinFirstApi run dev"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
